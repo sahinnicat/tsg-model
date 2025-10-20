@@ -1,0 +1,22 @@
+resources:
+  limits:
+    cpu: 500m
+    memory: 512Mi
+  requests:
+    cpu: 200m
+    memory: 128Mi
+vault:
+  enabled: true
+
+nodeSelector:
+  cronjob: "true"
+tolerations:
+- key: "cronjob"
+  operator: "Exists"
+  effect: "NoSchedule"
+
+
+workflows:
+  - name: tsg-model
+    args:
+      - "cd tasks/tsg && python main.py --write_files"

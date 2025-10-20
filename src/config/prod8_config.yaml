@@ -1,0 +1,19 @@
+openai:
+  AZURE_OPENAI_API_KEY: ${AZURE_OPENAI_API_KEY}
+  AZURE_OPENAI_ENDPOINT: "https://kocfinansidea.openai.azure.com/"
+  AZURE_OPENAI_API_VERSION: "2024-02-15-preview"
+  AZURE_OPENAI_CHAT_DEPLOYMENT_NAME: "gpt-4o-mini"
+  AZURE_OPENAI_EMBEDDING_DEPLOYMENT_NAME: "text-embedding-3-small-asistan"
+  AZURE_OPENAI_EMBEDDING_API_VERSION: "2023-05-15"
+  AZURE_OPENAI_RETRIES: 5
+
+tesseract:
+  TESSDATA_PREFIX: "/usr/share/tesseract-ocr/5/tessdata"
+  TESSERACT_CMD: "/usr/bin/tesseract"
+  POPPLER_PATH: "/usr/bin"
+smb_server:
+  SERVER_NAME: 'kf1file.ist-kocfinans.kocfinans.com.tr'
+  SHARE_NAME: 'Grup'
+  RPA_PATH: "Ortak\\IT&Risk\\TSG\\"
+  USERNAME: ${SMB_USERNAME}
+  PASSWORD: ${SMB_PASSWORD}
